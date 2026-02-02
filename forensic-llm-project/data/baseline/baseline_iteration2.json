@@ -1,0 +1,2637 @@
+{
+    "snapshot_type": "baseline",
+    "timestamp": "2026-02-02T06:03:32.508881Z",
+    "system": {
+        "os": "Darwin",
+        "os_version": "26.0.1",
+        "machine": "arm64",
+        "user": "princech"
+    },
+    "paths": {
+        "ollama": {
+            "base_path": "/Users/princech/.ollama",
+            "files": [
+                {
+                    "path": "/Users/princech/.ollama/id_ed25519",
+                    "size_bytes": 387,
+                    "modified_time": "Mon Jan 12 12:55:14 2026"
+                },
+                {
+                    "path": "/Users/princech/.ollama/id_ed25519.pub",
+                    "size_bytes": 81,
+                    "modified_time": "Mon Jan 12 12:55:14 2026"
+                },
+                {
+                    "path": "/Users/princech/.ollama/history",
+                    "size_bytes": 225,
+                    "modified_time": "Sat Jan 31 10:13:45 2026"
+                },
+                {
+                    "path": "/Users/princech/.ollama/models/blobs/sha256-542b217f179c7825eeb5bca3c77d2b75ed05bafbd3451d9188891a60a85337c6",
+                    "size_bytes": 148,
+                    "modified_time": "Mon Jan 26 19:41:04 2026"
+                },
+                {
+                    "path": "/Users/princech/.ollama/models/blobs/sha256-633fc5be925f9a484b61d6f9b9a78021eeb462100bd557309f01ba84cac26adf",
+                    "size_bytes": 2176177120,
+                    "modified_time": "Mon Jan 26 19:40:59 2026"
+                },
+                {
+                    "path": "/Users/princech/.ollama/models/blobs/sha256-fa8235e5b48faca34e3ca98cf4f694ef08bd216d28b58071a1f85b1d50cb814d",
+                    "size_bytes": 1084,
+                    "modified_time": "Mon Jan 26 19:41:01 2026"
+                },
+                {
+                    "path": "/Users/princech/.ollama/models/blobs/sha256-8dde1baf1db03d318a2ab076ae363318357dff487bdd8c1703a29886611e581f",
+                    "size_bytes": 78,
+                    "modified_time": "Mon Jan 26 19:41:07 2026"
+                },
+                {
+                    "path": "/Users/princech/.ollama/models/blobs/sha256-23291dc44752bac878bf46ab0f2b8daf75c710060f80f1a351151c7be2f5ee0f",
+                    "size_bytes": 483,
+                    "modified_time": "Mon Jan 26 19:41:08 2026"
+                },
+                {
+                    "path": "/Users/princech/.ollama/models/manifests/registry.ollama.ai/library/phi3/mini",
+                    "size_bytes": 856,
+                    "modified_time": "Mon Jan 26 19:41:11 2026"
+                },
+                {
+                    "path": "/Users/princech/.ollama/logs/server-1.log",
+                    "size_bytes": 2139,
+                    "modified_time": "Mon Jan 26 19:23:44 2026"
+                },
+                {
+                    "path": "/Users/princech/.ollama/logs/app-1.log",
+                    "size_bytes": 1252,
+                    "modified_time": "Mon Jan 26 19:23:44 2026"
+                },
+                {
+                    "path": "/Users/princech/.ollama/logs/app.log",
+                    "size_bytes": 17991,
+                    "modified_time": "Mon Feb  2 11:31:49 2026"
+                },
+                {
+                    "path": "/Users/princech/.ollama/logs/server.log",
+                    "size_bytes": 91832,
+                    "modified_time": "Sat Jan 31 10:14:09 2026"
+                }
+            ]
+        },
+        "logs": {
+            "base_path": "/Users/princech/Library/Logs",
+            "files": [
+                {
+                    "path": "/Users/princech/Library/Logs/PhotosSearch.aapbz",
+                    "size_bytes": 7424,
+                    "modified_time": "Mon Feb  2 08:53:53 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DiscRecording.log",
+                    "size_bytes": 2566,
+                    "modified_time": "Thu Jan  8 21:25:41 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DiskDrill.log",
+                    "size_bytes": 407108,
+                    "modified_time": "Fri Sep 12 08:39:54 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/fsck_hfs.log",
+                    "size_bytes": 21406,
+                    "modified_time": "Sat Jan 10 17:27:52 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/PhotosUpgrade.aapbz",
+                    "size_bytes": 39777,
+                    "modified_time": "Sun Oct 19 10:09:32 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/FinderLog_lastrun.log",
+                    "size_bytes": 1806,
+                    "modified_time": "Sat Jul  5 09:45:22 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/HelperLog.log",
+                    "size_bytes": 763,
+                    "modified_time": "Sat Jul  5 09:51:07 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/logArchive_2025-07-05_04-15-27.543.zip",
+                    "size_bytes": 226175,
+                    "modified_time": "Sat Jul  5 09:45:27 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/StartupLog.log",
+                    "size_bytes": 902,
+                    "modified_time": "Sat Jul  5 11:41:41 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/StartupLog_lastrun.log",
+                    "size_bytes": 902,
+                    "modified_time": "Sat Jul  5 09:45:27 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/logArchive_2025-07-05_06-11-41.188.zip",
+                    "size_bytes": 12251620,
+                    "modified_time": "Sat Jul  5 11:41:42 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/logArchive_2025-06-14_07-03-46.430.zip",
+                    "size_bytes": 9746455,
+                    "modified_time": "Sat Jun 14 12:33:47 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/current_log.txt",
+                    "size_bytes": 432803,
+                    "modified_time": "Tue Jul  8 16:38:05 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/logArchive_2025-06-14_05-10-10.196.zip",
+                    "size_bytes": 207183,
+                    "modified_time": "Sat Jun 14 10:40:10 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/last_run_current_log1.txt",
+                    "size_bytes": 49999912,
+                    "modified_time": "Sat Jul  5 11:00:10 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/last_run_current_log_header.txt",
+                    "size_bytes": 80038,
+                    "modified_time": "Sat Jul  5 10:10:19 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/logArchive_2025-06-14_05-10-18.285.zip",
+                    "size_bytes": 1991,
+                    "modified_time": "Sat Jun 14 10:40:18 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/last_run_current_log.txt",
+                    "size_bytes": 41863533,
+                    "modified_time": "Sat Jul  5 11:41:34 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/FinderLog.log",
+                    "size_bytes": 1975,
+                    "modified_time": "Sat Jul  5 11:41:36 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/AppLifeCycle/current_log.txt",
+                    "size_bytes": 261912,
+                    "modified_time": "Tue Jul  8 16:38:05 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/restarter/logArchive_2025-06-14_07-03-39.932.zip",
+                    "size_bytes": 1997,
+                    "modified_time": "Sat Jun 14 12:33:39 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/restarter/logArchive_2025-04-26_08-04-30.303.zip",
+                    "size_bytes": 1214,
+                    "modified_time": "Sat Apr 26 13:34:30 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/restarter/logArchive_2025-07-05_06-11-32.205.zip",
+                    "size_bytes": 1159,
+                    "modified_time": "Sat Jul  5 11:41:32 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/restarter/current_log.txt",
+                    "size_bytes": 1366,
+                    "modified_time": "Sat Jul  5 11:41:34 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/restarter/logArchive_2025-06-14_05-10-10.450.zip",
+                    "size_bytes": 1160,
+                    "modified_time": "Sat Jun 14 10:40:10 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/restarter/last_run_current_log.txt",
+                    "size_bytes": 1376,
+                    "modified_time": "Sat Jun 14 12:33:42 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/restarter/logArchive_2025-05-10_07-39-50.592.zip",
+                    "size_bytes": 1155,
+                    "modified_time": "Sat May 10 13:09:50 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/media/current_log1.txt",
+                    "size_bytes": 49999963,
+                    "modified_time": "Sat Jul  5 11:20:30 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/media/logArchive_2025-07-05_04-21-07.090.zip",
+                    "size_bytes": 4493077,
+                    "modified_time": "Sat Jul  5 09:51:07 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/media/logArchive_2025-04-26_05-28-48.538.zip",
+                    "size_bytes": 6288571,
+                    "modified_time": "Sat Apr 26 10:58:49 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/media/current_log.txt",
+                    "size_bytes": 24764451,
+                    "modified_time": "Sat Jul  5 11:41:34 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/media/logArchive_2025-05-10_05-24-09.217.zip",
+                    "size_bytes": 8275273,
+                    "modified_time": "Sat May 10 10:54:10 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/media/last_run_current_log1.txt",
+                    "size_bytes": 49999803,
+                    "modified_time": "Sat Jun 14 12:32:42 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/media/last_run_current_log_header.txt",
+                    "size_bytes": 80038,
+                    "modified_time": "Sat Jun 14 11:08:09 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/media/current_log_header.txt",
+                    "size_bytes": 80038,
+                    "modified_time": "Sat Jul  5 10:36:27 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/media/logArchive_2025-06-14_05-10-22.275.zip",
+                    "size_bytes": 7633118,
+                    "modified_time": "Sat Jun 14 10:40:23 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/media/last_run_current_log.txt",
+                    "size_bytes": 3198433,
+                    "modified_time": "Sat Jun 14 12:33:41 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/media/logArchive_2025-04-12_05-27-22.630.zip",
+                    "size_bytes": 7586631,
+                    "modified_time": "Sat Apr 12 10:57:23 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/media/calls/1751689266590_cee65180-344d-4a56-9eab-db205b3eb53d.1.log",
+                    "size_bytes": 49999931,
+                    "modified_time": "Sat Jul  5 11:20:40 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/SparkMacDesktop/media/calls/1751689266590_cee65180-344d-4a56-9eab-db205b3eb53d.log",
+                    "size_bytes": 23677922,
+                    "modified_time": "Sat Jul  5 11:41:31 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/WebexHelper/WebexHelper_info_0.log",
+                    "size_bytes": 32,
+                    "modified_time": "Sat Apr 26 10:58:50 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/WebexHelper/WebexHelper_error_0.log",
+                    "size_bytes": 32,
+                    "modified_time": "Sat Apr 26 10:58:50 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/zoom.us/zoom_feedback/zoom_memlog_1915_20241221-225246.log.zenc",
+                    "size_bytes": 6211687,
+                    "modified_time": "Sun Dec 22 11:36:29 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/zoom.us/zoom_feedback/zoom_memlog_8107_20250509-164718.log.zenc",
+                    "size_bytes": 1201435,
+                    "modified_time": "Fri May  9 16:53:06 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/Canva/main.log",
+                    "size_bytes": 829610,
+                    "modified_time": "Tue Jan 27 16:44:41 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DiagnosticReports/proactive_event_tracker-com_apple_Trial-com_apple_triald_system_2026-01-28-190608_MacBook-Air-2.diag",
+                    "size_bytes": 19678,
+                    "modified_time": "Wed Jan 28 19:06:08 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DiagnosticReports/proactive_event_tracker-com_apple_Trial-com_apple_triald_2026-02-02-084831_MacBook-Air-2.diag",
+                    "size_bytes": 22864,
+                    "modified_time": "Mon Feb  2 08:48:32 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DiagnosticReports/proactive_event_tracker-com_apple_Trial-com_apple_triald_system_2026-01-29-181027_MacBook-Air-2.diag",
+                    "size_bytes": 6117,
+                    "modified_time": "Thu Jan 29 18:10:27 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DiagnosticReports/proactive_event_tracker-com_apple_Trial-com_apple_triald_2026-01-28-190607_MacBook-Air-2.diag",
+                    "size_bytes": 15173,
+                    "modified_time": "Wed Jan 28 19:06:07 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DiagnosticReports/proactive_event_tracker-com_apple_Trial-com_apple_triald_2026-01-29-181026_MacBook-Air-2.diag",
+                    "size_bytes": 65831,
+                    "modified_time": "Thu Jan 29 18:10:26 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DiagnosticReports/proactive_event_tracker-com_apple_Trial-com_apple_triald_system_2026-01-30-151408_MacBook-Air-2.diag",
+                    "size_bytes": 26419,
+                    "modified_time": "Fri Jan 30 15:14:08 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DiagnosticReports/proactive_event_tracker-com_apple_Trial-com_apple_triald_system_2026-01-27-215704_MacBook-Air-2.diag",
+                    "size_bytes": 6117,
+                    "modified_time": "Tue Jan 27 21:57:04 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DiagnosticReports/SFA-pcs.json_2026-01-30-151411_MacBook-Air-2.diag",
+                    "size_bytes": 386,
+                    "modified_time": "Fri Jan 30 15:14:11 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DiagnosticReports/SFA-pcs.json_2026-01-29-180934_MacBook-Air-2.diag",
+                    "size_bytes": 386,
+                    "modified_time": "Thu Jan 29 18:09:34 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DiagnosticReports/proactive_event_tracker-com_apple_Trial-com_apple_triald_system_2026-02-01-141047_MacBook-Air-2.diag",
+                    "size_bytes": 12849,
+                    "modified_time": "Sun Feb  1 14:10:47 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DiagnosticReports/proactive_event_tracker-com_apple_Trial-com_apple_triald_2026-01-27-215704_MacBook-Air-2.diag",
+                    "size_bytes": 53389,
+                    "modified_time": "Tue Jan 27 21:57:04 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DiagnosticReports/SFA-local.json_2026-02-01-141043_MacBook-Air-2.diag",
+                    "size_bytes": 388,
+                    "modified_time": "Sun Feb  1 14:10:43 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DiagnosticReports/SFA-CloudServices.json_2026-02-02-084837_MacBook-Air-2.diag",
+                    "size_bytes": 403,
+                    "modified_time": "Mon Feb  2 08:48:37 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DiagnosticReports/SFA-swtransparency.json_2026-02-01-141035_MacBook-Air-2.diag",
+                    "size_bytes": 789,
+                    "modified_time": "Sun Feb  1 14:10:35 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DiagnosticReports/SFA-sos.json_2026-02-01-141041_MacBook-Air-2.diag",
+                    "size_bytes": 386,
+                    "modified_time": "Sun Feb  1 14:10:41 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DiagnosticReports/proactive_event_tracker-com_apple_Trial-com_apple_triald_2026-02-01-141045_MacBook-Air-2.diag",
+                    "size_bytes": 30167,
+                    "modified_time": "Sun Feb  1 14:10:45 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DiagnosticReports/SFA-CloudServices.json_2026-02-01-141039_MacBook-Air-2.diag",
+                    "size_bytes": 403,
+                    "modified_time": "Sun Feb  1 14:10:39 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DiagnosticReports/SFA-local.json_2026-02-02-084840_MacBook-Air-2.diag",
+                    "size_bytes": 388,
+                    "modified_time": "Mon Feb  2 08:48:40 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DiagnosticReports/proactive_event_tracker-com_apple_Trial-com_apple_triald_2026-01-30-151408_MacBook-Air-2.diag",
+                    "size_bytes": 18746,
+                    "modified_time": "Fri Jan 30 15:14:08 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DiagnosticReports/SFA-swtransparency.json_2026-01-30-151405_MacBook-Air-2.diag",
+                    "size_bytes": 788,
+                    "modified_time": "Fri Jan 30 15:14:05 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DiagnosticReports/SFA-sos.json_2026-01-26-180648_MacBook-Air-2.diag",
+                    "size_bytes": 386,
+                    "modified_time": "Mon Jan 26 18:06:48 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DiagnosticReports/SFA-sos.json_2026-02-02-084839_MacBook-Air-2.diag",
+                    "size_bytes": 386,
+                    "modified_time": "Mon Feb  2 08:48:39 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DiagnosticReports/SFA-networking.json_2026-02-02-084835_MacBook-Air-2.diag",
+                    "size_bytes": 435,
+                    "modified_time": "Mon Feb  2 08:48:35 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DiagnosticReports/SFA-pcs.json_2026-02-02-084840_MacBook-Air-2.diag",
+                    "size_bytes": 386,
+                    "modified_time": "Mon Feb  2 08:48:40 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DiagnosticReports/SFA-networking.json_2026-02-01-141036_MacBook-Air-2.diag",
+                    "size_bytes": 435,
+                    "modified_time": "Sun Feb  1 14:10:36 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DiagnosticReports/proactive_event_tracker-com_apple_Trial-com_apple_triald_system_2026-02-02-084832_MacBook-Air-2.diag",
+                    "size_bytes": 14255,
+                    "modified_time": "Mon Feb  2 08:48:32 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DiagnosticReports/SFA-ckks.json_2026-01-28-190605_MacBook-Air-2.diag",
+                    "size_bytes": 689,
+                    "modified_time": "Wed Jan 28 19:06:05 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DiagnosticReports/SFA-rootNetworking.json_2026-01-26-180647_MacBook-Air-2.diag",
+                    "size_bytes": 550,
+                    "modified_time": "Mon Jan 26 18:06:47 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DiagnosticReports/SFA-swtransparency.json_2026-01-28-190557_MacBook-Air-2.diag",
+                    "size_bytes": 789,
+                    "modified_time": "Wed Jan 28 19:05:58 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DiagnosticReports/SFA-rootNetworking.json_2026-02-02-084836_MacBook-Air-2.diag",
+                    "size_bytes": 438,
+                    "modified_time": "Mon Feb  2 08:48:36 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/Homebrew/php/post_install.09.pear.log",
+                    "size_bytes": 141,
+                    "modified_time": "Mon Jan 12 21:15:16 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/Homebrew/php/post_install.08.pear.log",
+                    "size_bytes": 149,
+                    "modified_time": "Mon Jan 12 21:15:16 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/Homebrew/php/post_install.03.pear.log",
+                    "size_bytes": 146,
+                    "modified_time": "Mon Jan 12 21:15:16 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/Homebrew/php/post_install.02.pear.log",
+                    "size_bytes": 142,
+                    "modified_time": "Mon Jan 12 21:15:16 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/Homebrew/php/post_install.04.pear.log",
+                    "size_bytes": 153,
+                    "modified_time": "Mon Jan 12 21:15:16 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/Homebrew/php/post_install.05.pear.log",
+                    "size_bytes": 143,
+                    "modified_time": "Mon Jan 12 21:15:16 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/Homebrew/php/post_install.12.pear.log",
+                    "size_bytes": 967,
+                    "modified_time": "Mon Jan 12 21:15:25 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/Homebrew/php/post_install.01.pear.log",
+                    "size_bytes": 151,
+                    "modified_time": "Mon Jan 12 21:15:16 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/Homebrew/php/post_install.10.pear.log",
+                    "size_bytes": 148,
+                    "modified_time": "Mon Jan 12 21:15:16 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/Homebrew/php/post_install.11.pear.log",
+                    "size_bytes": 147,
+                    "modified_time": "Mon Jan 12 21:15:16 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/Homebrew/php/post_install.07.pear.log",
+                    "size_bytes": 146,
+                    "modified_time": "Mon Jan 12 21:15:16 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/Homebrew/php/post_install.06.pear.log",
+                    "size_bytes": 148,
+                    "modified_time": "Mon Jan 12 21:15:16 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/com.apple.CloudTelemetry/XPCService/com.apple.swtransparencyd/CloudTelemetry_messageLog_2026-01-31-20-48-40.txt",
+                    "size_bytes": 258,
+                    "modified_time": "Sun Feb  1 14:10:33 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/com.apple.CloudTelemetry/XPCService/com.apple.privatecloudcomputed/CloudTelemetry_messageLog_2026-01-26-09-18-41.txt",
+                    "size_bytes": 0,
+                    "modified_time": "Mon Jan 26 09:18:41 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/com.apple.CloudTelemetry/XPCService/com.apple.identityservicesd/CloudTelemetry_messageLog_2026-02-01-14-10-31.txt",
+                    "size_bytes": 0,
+                    "modified_time": "Sun Feb  1 14:10:31 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/com.apple.CloudTelemetry/XPCService/com.apple.cloudd/CloudTelemetry_messageLog_2026-01-24-11-44-46.txt",
+                    "size_bytes": 0,
+                    "modified_time": "Sat Jan 24 11:44:46 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/Webex Meetings/cws/wbxtra_cws_20250222_102345.wbt",
+                    "size_bytes": 12104,
+                    "modified_time": "Sat Feb 22 10:23:45 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/Webex Meetings/cws/wbxtra_cws_20250705_095114.wbt",
+                    "size_bytes": 7028,
+                    "modified_time": "Sat Jul  5 09:51:18 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/Webex Meetings/cws/daemon/wbxtra_cwsd_20250223_111724_210856.wbt",
+                    "size_bytes": 2096284,
+                    "modified_time": "Mon Feb 24 21:08:56 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/Webex Meetings/cws/daemon/wbxtra_cwsd_20250226_145158_105038.wbt",
+                    "size_bytes": 2096248,
+                    "modified_time": "Sat Mar  1 10:50:38 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/Webex Meetings/cws/daemon/wbxtra_cwsd_20250222_102345_111724.wbt",
+                    "size_bytes": 2096292,
+                    "modified_time": "Sun Feb 23 11:17:24 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/Webex Meetings/cws/daemon/wbxtra_cwsd_20250224_210856_145158.wbt",
+                    "size_bytes": 2096280,
+                    "modified_time": "Wed Feb 26 14:51:58 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/Webex Meetings/cws/daemon/wbxtra_cwsd_20250302_165532.wbt",
+                    "size_bytes": 1330996,
+                    "modified_time": "Tue Mar  4 08:52:01 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/Webex Meetings/cws/daemon/wbxtra_cwsd_20250301_105038_165532.wbt",
+                    "size_bytes": 2096308,
+                    "modified_time": "Sun Mar  2 16:55:32 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DeviceLink/AppleMobileDeviceHelper.00.log",
+                    "size_bytes": 960,
+                    "modified_time": "Sun Jan 12 18:14:05 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/idea.log",
+                    "size_bytes": 5546253,
+                    "modified_time": "Tue Jan 27 16:44:20 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/open-telemetry-metrics.2026-01-27-16-35-11.csv",
+                    "size_bytes": 166531,
+                    "modified_time": "Tue Jan 27 16:44:20 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/open-telemetry-metrics.2025-12-18-21-21-37.csv",
+                    "size_bytes": 10499145,
+                    "modified_time": "Sun Dec 21 15:00:47 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/open-telemetry-metrics.2025-12-23-21-15-40.csv",
+                    "size_bytes": 10499585,
+                    "modified_time": "Fri Dec 26 13:25:01 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/open-telemetry-metrics.2025-12-17-10-00-05.csv",
+                    "size_bytes": 10498995,
+                    "modified_time": "Thu Dec 18 10:03:02 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/open-telemetry-metrics.2025-12-10-16-57-10.csv",
+                    "size_bytes": 10498956,
+                    "modified_time": "Sat Dec 13 15:03:46 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/open-telemetry-metrics.2025-12-27-13-41-42.csv",
+                    "size_bytes": 10499737,
+                    "modified_time": "Sun Dec 28 12:05:31 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/open-telemetry-metrics-plotter.html",
+                    "size_bytes": 54547,
+                    "modified_time": "Tue Jan 27 16:35:11 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/open-telemetry-metrics.2025-12-21-15-01-47.csv",
+                    "size_bytes": 10498296,
+                    "modified_time": "Tue Dec 23 21:14:40 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/open-telemetry-metrics.2025-12-26-13-26-02.csv",
+                    "size_bytes": 10499626,
+                    "modified_time": "Sat Dec 27 13:40:42 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/open-telemetry-metrics.2025-12-14-19-13-03.csv",
+                    "size_bytes": 10498930,
+                    "modified_time": "Wed Dec 17 09:59:05 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/open-telemetry-metrics.2025-12-13-15-04-46.csv",
+                    "size_bytes": 10489243,
+                    "modified_time": "Sun Dec 14 19:12:03 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/open-telemetry-metrics.2025-12-18-10-04-02.csv",
+                    "size_bytes": 10498937,
+                    "modified_time": "Thu Dec 18 21:20:37 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/open-telemetry-metrics.2025-12-29-17-58-41.csv",
+                    "size_bytes": 7040377,
+                    "modified_time": "Thu Jan  1 11:03:51 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/open-telemetry-metrics.2025-12-08-09-04-54.csv",
+                    "size_bytes": 10495519,
+                    "modified_time": "Wed Dec 10 16:56:09 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/open-telemetry-metrics.2025-12-28-12-06-31.csv",
+                    "size_bytes": 10500026,
+                    "modified_time": "Mon Dec 29 17:57:41 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/storage-diagnostic-2025-03-09-22-20-05.877.json",
+                    "size_bytes": 69053,
+                    "modified_time": "Wed Mar 12 18:05:52 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/storage-diagnostic-on-shutdown-2025-12-02-10-54-10.109.json",
+                    "size_bytes": 635,
+                    "modified_time": "Tue Dec  2 11:42:47 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/storage-diagnostic-2025-02-05-18-50-21.912.json",
+                    "size_bytes": 68928,
+                    "modified_time": "Sun Feb  9 22:35:08 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/storage-diagnostic-on-shutdown-2026-01-27-16-35-10.990.json",
+                    "size_bytes": 629,
+                    "modified_time": "Tue Jan 27 16:44:20 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/storage-diagnostic-on-shutdown-2025-03-04-08-53-17.745.json",
+                    "size_bytes": 628,
+                    "modified_time": "Tue Mar  4 10:28:30 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/storage-diagnostic-2025-07-18-10-29-36.775.json",
+                    "size_bytes": 69403,
+                    "modified_time": "Thu Jul 31 09:16:18 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/storage-diagnostic-on-shutdown-2025-12-08-09-04-54.666.json",
+                    "size_bytes": 638,
+                    "modified_time": "Thu Jan  1 11:03:51 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/storage-diagnostic-2025-03-28-18-58-24.923.json",
+                    "size_bytes": 78190,
+                    "modified_time": "Sun Mar 30 17:06:51 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/storage-diagnostic-on-shutdown-2025-03-24-19-00-48.826.json",
+                    "size_bytes": 630,
+                    "modified_time": "Mon Mar 24 19:07:04 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/storage-diagnostic-on-shutdown-2025-03-28-18-58-24.923.json",
+                    "size_bytes": 637,
+                    "modified_time": "Sun Mar 30 17:07:16 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/storage-diagnostic-2025-03-24-19-00-48.826.json",
+                    "size_bytes": 69184,
+                    "modified_time": "Mon Mar 24 19:06:49 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/storage-diagnostic-on-shutdown-2025-07-18-10-29-36.775.json",
+                    "size_bytes": 637,
+                    "modified_time": "Thu Jul 31 09:17:11 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/storage-diagnostic-2025-12-08-09-04-54.666.json",
+                    "size_bytes": 69267,
+                    "modified_time": "Thu Jan  1 11:02:54 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/storage-diagnostic-2026-01-27-16-35-10.990.json",
+                    "size_bytes": 68916,
+                    "modified_time": "Tue Jan 27 16:44:11 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/storage-diagnostic-on-shutdown-2025-02-05-18-50-21.912.json",
+                    "size_bytes": 626,
+                    "modified_time": "Sun Feb  9 22:35:55 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/storage-diagnostic-2025-02-09-22-41-39.331.json",
+                    "size_bytes": 53376,
+                    "modified_time": "Tue Mar  4 08:50:57 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/storage-diagnostic-2025-03-04-08-53-17.745.json",
+                    "size_bytes": 69151,
+                    "modified_time": "Tue Mar  4 10:27:56 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/storage-diagnostic-on-shutdown-2025-03-09-22-20-05.877.json",
+                    "size_bytes": 630,
+                    "modified_time": "Wed Mar 12 18:05:55 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/storage-diagnostic-2025-12-02-10-54-10.109.json",
+                    "size_bytes": 69219,
+                    "modified_time": "Tue Dec  2 11:42:11 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/storage-diagnostic-on-shutdown-2025-01-02-08-54-06.428.json",
+                    "size_bytes": 629,
+                    "modified_time": "Fri Jan 10 14:01:29 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 23 capstone project.66bce96f/diagnostic-2024-12-25-11-05-01.399.html",
+                    "size_bytes": 16405,
+                    "modified_time": "Wed Dec 25 11:05:01 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 23 capstone project.66bce96f/diagnostic-2024-12-25-11-07-55.293.html",
+                    "size_bytes": 14942,
+                    "modified_time": "Wed Dec 25 11:07:55 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 23 capstone project.66bce96f/diagnostic-2024-12-25-11-07-55.212.json",
+                    "size_bytes": 5857,
+                    "modified_time": "Wed Dec 25 11:07:55 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 23 capstone project.66bce96f/diagnostic-2024-12-25-11-05-00.838.html",
+                    "size_bytes": 16225,
+                    "modified_time": "Wed Dec 25 11:05:00 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 23 capstone project.66bce96f/diagnostic-2025-12-02-11-31-02.823.json",
+                    "size_bytes": 5877,
+                    "modified_time": "Tue Dec  2 11:31:02 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 23 capstone project.66bce96f/diagnostic-2024-12-25-11-05-06.422.html",
+                    "size_bytes": 15295,
+                    "modified_time": "Wed Dec 25 11:05:06 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 23 capstone project.66bce96f/shared-index-events.json",
+                    "size_bytes": 2566,
+                    "modified_time": "Tue Dec  2 11:31:02 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 23 capstone project.66bce96f/diagnostic-2024-12-25-11-05-06.121.html",
+                    "size_bytes": 14004,
+                    "modified_time": "Wed Dec 25 11:05:06 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 23 capstone project.66bce96f/diagnostic-2025-12-02-10-57-50.867.html",
+                    "size_bytes": 16208,
+                    "modified_time": "Tue Dec  2 10:57:50 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 23 capstone project.66bce96f/diagnostic-2024-12-25-11-05-01.240.json",
+                    "size_bytes": 4900,
+                    "modified_time": "Wed Dec 25 11:05:01 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 23 capstone project.66bce96f/diagnostic-2024-12-25-11-05-01.240.html",
+                    "size_bytes": 15160,
+                    "modified_time": "Wed Dec 25 11:05:01 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 23 capstone project.66bce96f/diagnostic-2025-12-02-10-57-50.867.json",
+                    "size_bytes": 5881,
+                    "modified_time": "Tue Dec  2 10:57:50 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 23 capstone project.66bce96f/diagnostic-2024-12-25-11-05-06.422.json",
+                    "size_bytes": 5991,
+                    "modified_time": "Wed Dec 25 11:05:06 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 23 capstone project.66bce96f/diagnostic-2024-12-25-11-05-06.121.json",
+                    "size_bytes": 2654,
+                    "modified_time": "Wed Dec 25 11:05:06 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 23 capstone project.66bce96f/diagnostic-2025-12-02-11-31-02.823.html",
+                    "size_bytes": 16185,
+                    "modified_time": "Tue Dec  2 11:31:02 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 23 capstone project.66bce96f/diagnostic-2024-12-25-11-05-00.838.json",
+                    "size_bytes": 5975,
+                    "modified_time": "Wed Dec 25 11:05:00 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 23 capstone project.66bce96f/report.html",
+                    "size_bytes": 10611,
+                    "modified_time": "Tue Dec  2 11:31:02 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 23 capstone project.66bce96f/diagnostic-2024-12-25-11-07-55.212.html",
+                    "size_bytes": 16184,
+                    "modified_time": "Wed Dec 25 11:07:55 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 23 capstone project.66bce96f/diagnostic-2024-12-25-11-07-55.293.json",
+                    "size_bytes": 4457,
+                    "modified_time": "Wed Dec 25 11:07:55 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 23 capstone project.66bce96f/diagnostic-2024-12-25-11-05-01.399.json",
+                    "size_bytes": 7530,
+                    "modified_time": "Wed Dec 25 11:05:01 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 23 capstone project.66bce96f/changed-files-pushing-events.json",
+                    "size_bytes": 263,
+                    "modified_time": "Wed Dec 25 11:05:06 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 21 pong game.f8bdc155/diagnostic-2024-12-25-11-06-53.551.html",
+                    "size_bytes": 14913,
+                    "modified_time": "Wed Dec 25 11:06:53 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 21 pong game.f8bdc155/diagnostic-2025-12-02-11-26-57.948.json",
+                    "size_bytes": 5828,
+                    "modified_time": "Tue Dec  2 11:26:57 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 21 pong game.f8bdc155/diagnostic-2025-12-02-10-54-22.079.html",
+                    "size_bytes": 16087,
+                    "modified_time": "Tue Dec  2 10:54:22 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 21 pong game.f8bdc155/diagnostic-2024-12-25-11-06-48.002.html",
+                    "size_bytes": 16169,
+                    "modified_time": "Wed Dec 25 11:06:48 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 21 pong game.f8bdc155/diagnostic-2025-12-02-10-58-35.624.html",
+                    "size_bytes": 16095,
+                    "modified_time": "Tue Dec  2 10:58:35 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 21 pong game.f8bdc155/diagnostic-2025-03-09-22-21-34.178.html",
+                    "size_bytes": 14907,
+                    "modified_time": "Sun Mar  9 22:21:34 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 21 pong game.f8bdc155/diagnostic-2024-12-25-11-06-48.437.json",
+                    "size_bytes": 4896,
+                    "modified_time": "Wed Dec 25 11:06:48 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 21 pong game.f8bdc155/diagnostic-2024-12-25-11-06-53.186.json",
+                    "size_bytes": 2617,
+                    "modified_time": "Wed Dec 25 11:06:53 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 21 pong game.f8bdc155/shared-index-events.json",
+                    "size_bytes": 3210,
+                    "modified_time": "Tue Dec  2 11:26:58 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 21 pong game.f8bdc155/diagnostic-2025-03-09-22-21-33.951.json",
+                    "size_bytes": 5846,
+                    "modified_time": "Sun Mar  9 22:21:33 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 21 pong game.f8bdc155/diagnostic-2024-12-25-11-06-48.553.json",
+                    "size_bytes": 7453,
+                    "modified_time": "Wed Dec 25 11:06:48 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 21 pong game.f8bdc155/diagnostic-2024-12-25-11-06-48.553.html",
+                    "size_bytes": 16339,
+                    "modified_time": "Wed Dec 25 11:06:48 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 21 pong game.f8bdc155/diagnostic-2025-03-09-22-21-33.951.html",
+                    "size_bytes": 16153,
+                    "modified_time": "Sun Mar  9 22:21:33 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 21 pong game.f8bdc155/diagnostic-2024-12-25-11-06-53.186.html",
+                    "size_bytes": 13962,
+                    "modified_time": "Wed Dec 25 11:06:53 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 21 pong game.f8bdc155/diagnostic-2024-12-25-11-06-48.437.html",
+                    "size_bytes": 15169,
+                    "modified_time": "Wed Dec 25 11:06:48 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 21 pong game.f8bdc155/diagnostic-2025-12-02-10-58-35.624.json",
+                    "size_bytes": 5851,
+                    "modified_time": "Tue Dec  2 10:58:35 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 21 pong game.f8bdc155/diagnostic-2025-03-09-22-21-34.178.json",
+                    "size_bytes": 4465,
+                    "modified_time": "Sun Mar  9 22:21:34 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 21 pong game.f8bdc155/diagnostic-2024-12-25-11-06-48.002.json",
+                    "size_bytes": 5931,
+                    "modified_time": "Wed Dec 25 11:06:48 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 21 pong game.f8bdc155/report.html",
+                    "size_bytes": 11397,
+                    "modified_time": "Tue Dec  2 11:26:57 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 21 pong game.f8bdc155/diagnostic-2025-12-02-10-54-22.079.json",
+                    "size_bytes": 5910,
+                    "modified_time": "Tue Dec  2 10:54:22 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 21 pong game.f8bdc155/diagnostic-2025-12-02-11-26-57.948.html",
+                    "size_bytes": 16123,
+                    "modified_time": "Tue Dec  2 11:26:57 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 21 pong game.f8bdc155/diagnostic-2024-12-25-11-06-53.551.json",
+                    "size_bytes": 4496,
+                    "modified_time": "Wed Dec 25 11:06:53 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 21 pong game.f8bdc155/changed-files-pushing-events.json",
+                    "size_bytes": 396,
+                    "modified_time": "Tue Dec  2 10:55:58 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 19.a686e404/diagnostic-2024-12-27-18-32-38.843.html",
+                    "size_bytes": 16427,
+                    "modified_time": "Fri Dec 27 18:32:38 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 19.a686e404/diagnostic-2024-12-27-18-32-38.209.html",
+                    "size_bytes": 16123,
+                    "modified_time": "Fri Dec 27 18:32:38 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 19.a686e404/diagnostic-2025-01-02-08-53-30.133.json",
+                    "size_bytes": 5809,
+                    "modified_time": "Thu Jan  2 08:53:30 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 19.a686e404/shared-index-events.json",
+                    "size_bytes": 1284,
+                    "modified_time": "Thu Jan  2 08:53:30 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 19.a686e404/diagnostic-2025-01-02-08-53-30.133.html",
+                    "size_bytes": 16082,
+                    "modified_time": "Thu Jan  2 08:53:30 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 19.a686e404/report.html",
+                    "size_bytes": 5895,
+                    "modified_time": "Thu Jan  2 08:53:30 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 19.a686e404/diagnostic-2024-12-27-18-32-38.209.json",
+                    "size_bytes": 5899,
+                    "modified_time": "Fri Dec 27 18:32:38 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 19.a686e404/diagnostic-2024-12-27-18-32-38.843.json",
+                    "size_bytes": 7776,
+                    "modified_time": "Fri Dec 27 18:32:38 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-05-50.825.html",
+                    "size_bytes": 13863,
+                    "modified_time": "Fri Mar 28 19:05:50 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-18-21.453.json",
+                    "size_bytes": 2182,
+                    "modified_time": "Fri Mar 28 19:18:21 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-01-28.791.json",
+                    "size_bytes": 12556,
+                    "modified_time": "Fri Mar 28 19:01:28 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-07-18-10-29-40.692.html",
+                    "size_bytes": 16062,
+                    "modified_time": "Fri Jul 18 10:29:41 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-05-50.798.html",
+                    "size_bytes": 15597,
+                    "modified_time": "Fri Mar 28 19:05:50 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-00-28.164.html",
+                    "size_bytes": 17645,
+                    "modified_time": "Fri Mar 28 19:00:28 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-00-57.318.json",
+                    "size_bytes": 2178,
+                    "modified_time": "Fri Mar 28 19:00:57 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-18-49.634.html",
+                    "size_bytes": 13863,
+                    "modified_time": "Fri Mar 28 19:18:49 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-18-59-05.516.json",
+                    "size_bytes": 12686,
+                    "modified_time": "Fri Mar 28 18:59:05 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-18-59-24.435.html",
+                    "size_bytes": 14919,
+                    "modified_time": "Fri Mar 28 18:59:24 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-02-47.870.html",
+                    "size_bytes": 14892,
+                    "modified_time": "Fri Mar 28 19:02:47 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-51-36.473.html",
+                    "size_bytes": 13858,
+                    "modified_time": "Fri Mar 28 19:51:36 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-00-57.291.html",
+                    "size_bytes": 14885,
+                    "modified_time": "Fri Mar 28 19:00:57 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-00-35.781.html",
+                    "size_bytes": 14876,
+                    "modified_time": "Fri Mar 28 19:00:35 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-22-34-11.187.json",
+                    "size_bytes": 2181,
+                    "modified_time": "Fri Mar 28 22:34:11 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-18-59-11.422.html",
+                    "size_bytes": 16249,
+                    "modified_time": "Fri Mar 28 18:59:11 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-02-06.011.json",
+                    "size_bytes": 4500,
+                    "modified_time": "Fri Mar 28 19:02:06 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-01-28.817.json",
+                    "size_bytes": 2178,
+                    "modified_time": "Fri Mar 28 19:01:28 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-10-46.167.html",
+                    "size_bytes": 14923,
+                    "modified_time": "Fri Mar 28 19:10:46 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-00-28.189.json",
+                    "size_bytes": 2173,
+                    "modified_time": "Fri Mar 28 19:00:28 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-18-59-05.084.html",
+                    "size_bytes": 15621,
+                    "modified_time": "Fri Mar 28 18:59:05 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-18-59-11.447.json",
+                    "size_bytes": 2173,
+                    "modified_time": "Fri Mar 28 18:59:11 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-18-53.601.json",
+                    "size_bytes": 2180,
+                    "modified_time": "Fri Mar 28 19:18:53 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-18-59-24.514.json",
+                    "size_bytes": 3922,
+                    "modified_time": "Fri Mar 28 18:59:24 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-06-58.286.json",
+                    "size_bytes": 2182,
+                    "modified_time": "Fri Mar 28 19:06:58 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/shared-index-events.json",
+                    "size_bytes": 963,
+                    "modified_time": "Fri Jul 18 10:29:41 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-06-58.316.json",
+                    "size_bytes": 2180,
+                    "modified_time": "Fri Mar 28 19:06:58 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-06-58.251.html",
+                    "size_bytes": 13863,
+                    "modified_time": "Fri Mar 28 19:06:58 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-10-39.649.json",
+                    "size_bytes": 5944,
+                    "modified_time": "Fri Mar 28 19:10:39 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-29-16-56-46.172.html",
+                    "size_bytes": 13858,
+                    "modified_time": "Sat Mar 29 16:56:46 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-10-46.454.html",
+                    "size_bytes": 15475,
+                    "modified_time": "Fri Mar 28 19:10:46 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-00-44.954.html",
+                    "size_bytes": 20466,
+                    "modified_time": "Fri Mar 28 19:00:44 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-18-59-24.020.json",
+                    "size_bytes": 2663,
+                    "modified_time": "Fri Mar 28 18:59:24 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-00-44.981.html",
+                    "size_bytes": 13863,
+                    "modified_time": "Fri Mar 28 19:00:44 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-00-44.981.json",
+                    "size_bytes": 2177,
+                    "modified_time": "Fri Mar 28 19:00:44 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-10-46.454.json",
+                    "size_bytes": 5875,
+                    "modified_time": "Fri Mar 28 19:10:46 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-29-16-56-46.172.json",
+                    "size_bytes": 2182,
+                    "modified_time": "Sat Mar 29 16:56:46 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-18-59-24.020.html",
+                    "size_bytes": 13934,
+                    "modified_time": "Fri Mar 28 18:59:24 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-00-44.954.json",
+                    "size_bytes": 18476,
+                    "modified_time": "Fri Mar 28 19:00:44 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-06-58.251.json",
+                    "size_bytes": 2180,
+                    "modified_time": "Fri Mar 28 19:06:58 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-10-39.649.html",
+                    "size_bytes": 16195,
+                    "modified_time": "Fri Mar 28 19:10:39 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-06-58.316.html",
+                    "size_bytes": 13863,
+                    "modified_time": "Fri Mar 28 19:06:58 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-06-58.286.html",
+                    "size_bytes": 13858,
+                    "modified_time": "Fri Mar 28 19:06:58 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-18-59-24.514.html",
+                    "size_bytes": 14602,
+                    "modified_time": "Fri Mar 28 18:59:24 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-18-59-11.447.html",
+                    "size_bytes": 13858,
+                    "modified_time": "Fri Mar 28 18:59:11 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-18-53.601.html",
+                    "size_bytes": 13863,
+                    "modified_time": "Fri Mar 28 19:18:53 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-18-59-05.084.json",
+                    "size_bytes": 5177,
+                    "modified_time": "Fri Mar 28 18:59:05 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-01-28.817.html",
+                    "size_bytes": 13863,
+                    "modified_time": "Fri Mar 28 19:01:28 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-00-28.189.html",
+                    "size_bytes": 13858,
+                    "modified_time": "Fri Mar 28 19:00:28 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-10-46.167.json",
+                    "size_bytes": 4578,
+                    "modified_time": "Fri Mar 28 19:10:46 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-18-59-11.422.json",
+                    "size_bytes": 8934,
+                    "modified_time": "Fri Mar 28 18:59:11 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-02-06.011.html",
+                    "size_bytes": 14895,
+                    "modified_time": "Fri Mar 28 19:02:06 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/report.html",
+                    "size_bytes": 28119,
+                    "modified_time": "Fri Jul 18 10:29:41 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-00-35.781.json",
+                    "size_bytes": 4479,
+                    "modified_time": "Fri Mar 28 19:00:35 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-22-34-11.187.html",
+                    "size_bytes": 13858,
+                    "modified_time": "Fri Mar 28 22:34:11 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-02-47.870.json",
+                    "size_bytes": 4497,
+                    "modified_time": "Fri Mar 28 19:02:47 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-51-36.473.json",
+                    "size_bytes": 2182,
+                    "modified_time": "Fri Mar 28 19:51:36 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-00-57.291.json",
+                    "size_bytes": 4508,
+                    "modified_time": "Fri Mar 28 19:00:57 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-18-59-05.516.html",
+                    "size_bytes": 17324,
+                    "modified_time": "Fri Mar 28 18:59:05 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-18-59-24.435.json",
+                    "size_bytes": 4528,
+                    "modified_time": "Fri Mar 28 18:59:24 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-00-28.164.json",
+                    "size_bytes": 12637,
+                    "modified_time": "Fri Mar 28 19:00:28 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-05-50.798.json",
+                    "size_bytes": 6334,
+                    "modified_time": "Fri Mar 28 19:05:50 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-18-49.634.json",
+                    "size_bytes": 2180,
+                    "modified_time": "Fri Mar 28 19:18:49 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-00-57.318.html",
+                    "size_bytes": 13863,
+                    "modified_time": "Fri Mar 28 19:00:57 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/changed-files-pushing-events.json",
+                    "size_bytes": 2115,
+                    "modified_time": "Sat Mar 29 16:56:46 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-05-50.825.json",
+                    "size_bytes": 2180,
+                    "modified_time": "Fri Mar 28 19:05:50 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-07-18-10-29-40.692.json",
+                    "size_bytes": 5852,
+                    "modified_time": "Fri Jul 18 10:29:41 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-01-28.791.html",
+                    "size_bytes": 17910,
+                    "modified_time": "Fri Mar 28 19:01:28 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/dependencies.f2849cd8/diagnostic-2025-03-28-19-18-21.453.html",
+                    "size_bytes": 13858,
+                    "modified_time": "Fri Mar 28 19:18:21 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 26 nato alphabet.3ae29705/diagnostic-2025-12-08-09-11-54.103.json",
+                    "size_bytes": 5947,
+                    "modified_time": "Mon Dec  8 09:11:54 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 26 nato alphabet.3ae29705/shared-index-events.json",
+                    "size_bytes": 321,
+                    "modified_time": "Mon Dec  8 09:06:20 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 26 nato alphabet.3ae29705/diagnostic-2025-12-08-09-06-24.486.json",
+                    "size_bytes": 7447,
+                    "modified_time": "Mon Dec  8 09:06:24 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 26 nato alphabet.3ae29705/diagnostic-2025-12-08-09-06-24.104.html",
+                    "size_bytes": 15610,
+                    "modified_time": "Mon Dec  8 09:06:24 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 26 nato alphabet.3ae29705/diagnostic-2025-12-08-09-06-20.723.json",
+                    "size_bytes": 5141,
+                    "modified_time": "Mon Dec  8 09:06:20 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 26 nato alphabet.3ae29705/diagnostic-2025-12-08-09-06-23.614.json",
+                    "size_bytes": 2883,
+                    "modified_time": "Mon Dec  8 09:06:23 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 26 nato alphabet.3ae29705/diagnostic-2025-12-08-09-06-23.614.html",
+                    "size_bytes": 14167,
+                    "modified_time": "Mon Dec  8 09:06:23 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 26 nato alphabet.3ae29705/diagnostic-2025-12-08-09-06-24.486.html",
+                    "size_bytes": 16328,
+                    "modified_time": "Mon Dec  8 09:06:24 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 26 nato alphabet.3ae29705/diagnostic-2025-12-08-09-06-24.104.json",
+                    "size_bytes": 6337,
+                    "modified_time": "Mon Dec  8 09:06:24 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 26 nato alphabet.3ae29705/diagnostic-2025-12-08-09-06-20.723.html",
+                    "size_bytes": 15611,
+                    "modified_time": "Mon Dec  8 09:06:20 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 26 nato alphabet.3ae29705/diagnostic-2025-12-08-09-11-54.103.html",
+                    "size_bytes": 15306,
+                    "modified_time": "Mon Dec  8 09:11:54 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 26 nato alphabet.3ae29705/report.html",
+                    "size_bytes": 8047,
+                    "modified_time": "Mon Dec  8 09:11:54 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 26 nato alphabet.3ae29705/changed-files-pushing-events.json",
+                    "size_bytes": 660,
+                    "modified_time": "Mon Dec  8 09:11:53 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/pythonproject.808c50e5/diagnostic-2025-07-18-10-30-19.195.json",
+                    "size_bytes": 5880,
+                    "modified_time": "Fri Jul 18 10:30:19 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/pythonproject.808c50e5/diagnostic-2025-12-02-10-58-45.600.json",
+                    "size_bytes": 5834,
+                    "modified_time": "Tue Dec  2 10:58:45 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/pythonproject.808c50e5/diagnostic-2025-07-18-10-30-19.249.json",
+                    "size_bytes": 3909,
+                    "modified_time": "Fri Jul 18 10:30:19 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/pythonproject.808c50e5/diagnostic-2025-03-24-19-01-48.275.json",
+                    "size_bytes": 5921,
+                    "modified_time": "Mon Mar 24 19:01:48 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/pythonproject.808c50e5/diagnostic-2025-03-24-19-01-49.263.json",
+                    "size_bytes": 7510,
+                    "modified_time": "Mon Mar 24 19:01:49 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/pythonproject.808c50e5/shared-index-events.json",
+                    "size_bytes": 1604,
+                    "modified_time": "Tue Dec  2 10:58:45 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/pythonproject.808c50e5/diagnostic-2025-03-24-19-01-48.715.html",
+                    "size_bytes": 14127,
+                    "modified_time": "Mon Mar 24 19:01:48 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/pythonproject.808c50e5/diagnostic-2025-07-18-10-30-19.107.json",
+                    "size_bytes": 4461,
+                    "modified_time": "Fri Jul 18 10:30:19 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/pythonproject.808c50e5/diagnostic-2025-03-24-19-01-48.976.json",
+                    "size_bytes": 6331,
+                    "modified_time": "Mon Mar 24 19:01:48 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/pythonproject.808c50e5/diagnostic-2025-07-18-10-30-19.107.html",
+                    "size_bytes": 14886,
+                    "modified_time": "Fri Jul 18 10:30:19 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/pythonproject.808c50e5/diagnostic-2025-03-24-19-01-48.976.html",
+                    "size_bytes": 15553,
+                    "modified_time": "Mon Mar 24 19:01:48 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/pythonproject.808c50e5/diagnostic-2025-03-24-19-01-48.715.json",
+                    "size_bytes": 2848,
+                    "modified_time": "Mon Mar 24 19:01:48 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/pythonproject.808c50e5/diagnostic-2025-03-24-19-01-48.275.html",
+                    "size_bytes": 16150,
+                    "modified_time": "Mon Mar 24 19:01:48 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/pythonproject.808c50e5/diagnostic-2025-03-24-19-01-49.263.html",
+                    "size_bytes": 16334,
+                    "modified_time": "Mon Mar 24 19:01:49 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/pythonproject.808c50e5/diagnostic-2025-07-18-10-30-19.249.html",
+                    "size_bytes": 14647,
+                    "modified_time": "Fri Jul 18 10:30:19 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/pythonproject.808c50e5/diagnostic-2025-12-02-10-58-45.600.html",
+                    "size_bytes": 16145,
+                    "modified_time": "Tue Dec  2 10:58:45 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/pythonproject.808c50e5/diagnostic-2025-07-18-10-30-19.195.html",
+                    "size_bytes": 16134,
+                    "modified_time": "Fri Jul 18 10:30:19 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/pythonproject.808c50e5/report.html",
+                    "size_bytes": 9934,
+                    "modified_time": "Tue Dec  2 10:58:45 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/pythonproject.808c50e5/changed-files-pushing-events.json",
+                    "size_bytes": 396,
+                    "modified_time": "Mon Mar 24 19:07:01 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mac demo [day-24].f3c6b683/diagnostic-2025-01-02-08-54-12.410.html",
+                    "size_bytes": 16076,
+                    "modified_time": "Thu Jan  2 08:54:12 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mac demo [day-24].f3c6b683/diagnostic-2025-01-02-08-38-46.939.html",
+                    "size_bytes": 15603,
+                    "modified_time": "Thu Jan  2 08:38:46 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mac demo [day-24].f3c6b683/diagnostic-2025-01-02-08-38-46.106.json",
+                    "size_bytes": 5931,
+                    "modified_time": "Thu Jan  2 08:38:46 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mac demo [day-24].f3c6b683/shared-index-events.json",
+                    "size_bytes": 962,
+                    "modified_time": "Thu Jan  2 08:54:12 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mac demo [day-24].f3c6b683/diagnostic-2025-01-02-08-38-50.592.json",
+                    "size_bytes": 4498,
+                    "modified_time": "Thu Jan  2 08:38:50 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mac demo [day-24].f3c6b683/diagnostic-2025-01-02-08-38-46.565.html",
+                    "size_bytes": 14145,
+                    "modified_time": "Thu Jan  2 08:38:46 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mac demo [day-24].f3c6b683/diagnostic-2025-01-02-08-38-46.854.json",
+                    "size_bytes": 6339,
+                    "modified_time": "Thu Jan  2 08:38:46 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mac demo [day-24].f3c6b683/diagnostic-2025-01-02-08-54-12.195.json",
+                    "size_bytes": 4476,
+                    "modified_time": "Thu Jan  2 08:54:12 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mac demo [day-24].f3c6b683/diagnostic-2025-01-02-08-54-12.195.html",
+                    "size_bytes": 14911,
+                    "modified_time": "Thu Jan  2 08:54:12 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mac demo [day-24].f3c6b683/diagnostic-2025-01-02-08-38-46.854.html",
+                    "size_bytes": 15560,
+                    "modified_time": "Thu Jan  2 08:38:46 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mac demo [day-24].f3c6b683/diagnostic-2025-01-02-08-38-50.592.html",
+                    "size_bytes": 14915,
+                    "modified_time": "Thu Jan  2 08:38:50 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mac demo [day-24].f3c6b683/diagnostic-2025-01-02-08-38-46.565.json",
+                    "size_bytes": 2861,
+                    "modified_time": "Thu Jan  2 08:38:46 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mac demo [day-24].f3c6b683/report.html",
+                    "size_bytes": 9478,
+                    "modified_time": "Thu Jan  2 08:54:12 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mac demo [day-24].f3c6b683/diagnostic-2025-01-02-08-38-46.106.html",
+                    "size_bytes": 16153,
+                    "modified_time": "Thu Jan  2 08:38:46 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mac demo [day-24].f3c6b683/diagnostic-2025-01-02-08-38-46.939.json",
+                    "size_bytes": 6091,
+                    "modified_time": "Thu Jan  2 08:38:46 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mac demo [day-24].f3c6b683/diagnostic-2025-01-02-08-54-12.410.json",
+                    "size_bytes": 5909,
+                    "modified_time": "Thu Jan  2 08:54:12 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mac demo [day-24].f3c6b683/changed-files-pushing-events.json",
+                    "size_bytes": 925,
+                    "modified_time": "Thu Jan  2 09:59:15 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/light-edit.b12d3405/diagnostic-2025-07-18-10-29-46.636.html",
+                    "size_bytes": 14014,
+                    "modified_time": "Fri Jul 18 10:29:46 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/light-edit.b12d3405/shared-index-events.json",
+                    "size_bytes": 642,
+                    "modified_time": "Fri Jul 18 10:29:46 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/light-edit.b12d3405/diagnostic-2025-07-18-10-29-46.131.json",
+                    "size_bytes": 5106,
+                    "modified_time": "Fri Jul 18 10:29:46 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/light-edit.b12d3405/diagnostic-2025-07-18-10-29-46.131.html",
+                    "size_bytes": 15640,
+                    "modified_time": "Fri Jul 18 10:29:46 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/light-edit.b12d3405/report.html",
+                    "size_bytes": 5273,
+                    "modified_time": "Fri Jul 18 10:29:46 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/light-edit.b12d3405/diagnostic-2025-07-18-10-29-46.636.json",
+                    "size_bytes": 2675,
+                    "modified_time": "Fri Jul 18 10:29:46 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/flash-card-project-start.2cb026fb/diagnostic-2025-12-14-10-20-47.581.html",
+                    "size_bytes": 14242,
+                    "modified_time": "Sun Dec 14 10:20:47 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/flash-card-project-start.2cb026fb/diagnostic-2025-12-14-10-19-46.425.html",
+                    "size_bytes": 14034,
+                    "modified_time": "Sun Dec 14 10:19:46 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/flash-card-project-start.2cb026fb/diagnostic-2025-12-14-10-19-45.478.json",
+                    "size_bytes": 6275,
+                    "modified_time": "Sun Dec 14 10:19:45 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/flash-card-project-start.2cb026fb/diagnostic-2025-12-14-11-32-11.838.json",
+                    "size_bytes": 14547,
+                    "modified_time": "Sun Dec 14 11:32:11 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/flash-card-project-start.2cb026fb/diagnostic-2025-12-14-11-32-12.153.json",
+                    "size_bytes": 4491,
+                    "modified_time": "Sun Dec 14 11:32:12 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/flash-card-project-start.2cb026fb/diagnostic-2025-12-14-11-32-12.190.json",
+                    "size_bytes": 2186,
+                    "modified_time": "Sun Dec 14 11:32:12 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/flash-card-project-start.2cb026fb/diagnostic-2025-12-14-11-32-18.034.html",
+                    "size_bytes": 14904,
+                    "modified_time": "Sun Dec 14 11:32:18 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/flash-card-project-start.2cb026fb/diagnostic-2025-12-14-10-19-45.196.html",
+                    "size_bytes": 15571,
+                    "modified_time": "Sun Dec 14 10:19:45 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/flash-card-project-start.2cb026fb/diagnostic-2025-12-14-10-20-48.032.html",
+                    "size_bytes": 13882,
+                    "modified_time": "Sun Dec 14 10:20:48 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/flash-card-project-start.2cb026fb/diagnostic-2025-12-14-10-20-47.654.json",
+                    "size_bytes": 7828,
+                    "modified_time": "Sun Dec 14 10:20:47 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/flash-card-project-start.2cb026fb/diagnostic-2025-12-14-10-20-48.007.json",
+                    "size_bytes": 5478,
+                    "modified_time": "Sun Dec 14 10:20:48 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/flash-card-project-start.2cb026fb/shared-index-events.json",
+                    "size_bytes": 321,
+                    "modified_time": "Sun Dec 14 10:19:45 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/flash-card-project-start.2cb026fb/diagnostic-2025-12-14-10-20-47.197.html",
+                    "size_bytes": 14047,
+                    "modified_time": "Sun Dec 14 10:20:47 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/flash-card-project-start.2cb026fb/diagnostic-2025-12-14-10-20-47.197.json",
+                    "size_bytes": 2699,
+                    "modified_time": "Sun Dec 14 10:20:47 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/flash-card-project-start.2cb026fb/diagnostic-2025-12-14-10-20-48.007.html",
+                    "size_bytes": 15444,
+                    "modified_time": "Sun Dec 14 10:20:48 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/flash-card-project-start.2cb026fb/diagnostic-2025-12-14-10-20-47.654.html",
+                    "size_bytes": 15952,
+                    "modified_time": "Sun Dec 14 10:20:47 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/flash-card-project-start.2cb026fb/diagnostic-2025-12-14-10-20-48.032.json",
+                    "size_bytes": 2187,
+                    "modified_time": "Sun Dec 14 10:20:48 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/flash-card-project-start.2cb026fb/diagnostic-2025-12-14-10-19-45.196.json",
+                    "size_bytes": 5178,
+                    "modified_time": "Sun Dec 14 10:19:45 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/flash-card-project-start.2cb026fb/diagnostic-2025-12-14-11-32-18.034.json",
+                    "size_bytes": 4482,
+                    "modified_time": "Sun Dec 14 11:32:18 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/flash-card-project-start.2cb026fb/report.html",
+                    "size_bytes": 13461,
+                    "modified_time": "Sun Dec 14 11:32:18 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/flash-card-project-start.2cb026fb/diagnostic-2025-12-14-11-32-12.190.html",
+                    "size_bytes": 13882,
+                    "modified_time": "Sun Dec 14 11:32:12 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/flash-card-project-start.2cb026fb/diagnostic-2025-12-14-11-32-12.153.html",
+                    "size_bytes": 14933,
+                    "modified_time": "Sun Dec 14 11:32:12 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/flash-card-project-start.2cb026fb/diagnostic-2025-12-14-10-19-45.478.html",
+                    "size_bytes": 15591,
+                    "modified_time": "Sun Dec 14 10:19:45 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/flash-card-project-start.2cb026fb/diagnostic-2025-12-14-11-32-11.838.html",
+                    "size_bytes": 19565,
+                    "modified_time": "Sun Dec 14 11:32:11 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/flash-card-project-start.2cb026fb/changed-files-pushing-events.json",
+                    "size_bytes": 927,
+                    "modified_time": "Sun Dec 14 11:32:17 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/flash-card-project-start.2cb026fb/diagnostic-2025-12-14-10-20-47.581.json",
+                    "size_bytes": 2934,
+                    "modified_time": "Sun Dec 14 10:20:47 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/flash-card-project-start.2cb026fb/diagnostic-2025-12-14-10-19-46.425.json",
+                    "size_bytes": 2696,
+                    "modified_time": "Sun Dec 14 10:19:46 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/coffee maker.f4c4aba8/diagnostic-2025-03-10-17-29-50.037.json",
+                    "size_bytes": 4899,
+                    "modified_time": "Mon Mar 10 17:29:50 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/coffee maker.f4c4aba8/diagnostic-2025-03-10-17-29-50.254.html",
+                    "size_bytes": 16280,
+                    "modified_time": "Mon Mar 10 17:29:50 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/coffee maker.f4c4aba8/diagnostic-2025-03-10-17-29-49.534.html",
+                    "size_bytes": 16161,
+                    "modified_time": "Mon Mar 10 17:29:49 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/coffee maker.f4c4aba8/diagnostic-2025-03-10-17-29-55.148.html",
+                    "size_bytes": 13856,
+                    "modified_time": "Mon Mar 10 17:29:55 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/coffee maker.f4c4aba8/diagnostic-2025-03-10-17-29-55.122.html",
+                    "size_bytes": 14881,
+                    "modified_time": "Mon Mar 10 17:29:55 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/coffee maker.f4c4aba8/diagnostic-2025-03-24-19-00-52.329.json",
+                    "size_bytes": 4463,
+                    "modified_time": "Mon Mar 24 19:00:52 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/coffee maker.f4c4aba8/shared-index-events.json",
+                    "size_bytes": 1284,
+                    "modified_time": "Mon Mar 24 19:00:51 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/coffee maker.f4c4aba8/diagnostic-2025-03-10-17-29-54.747.json",
+                    "size_bytes": 2602,
+                    "modified_time": "Mon Mar 10 17:29:54 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/coffee maker.f4c4aba8/diagnostic-2025-03-24-19-00-51.764.html",
+                    "size_bytes": 16067,
+                    "modified_time": "Mon Mar 24 19:00:52 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/coffee maker.f4c4aba8/diagnostic-2025-03-24-19-00-51.764.json",
+                    "size_bytes": 5866,
+                    "modified_time": "Mon Mar 24 19:00:52 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/coffee maker.f4c4aba8/diagnostic-2025-03-10-17-29-54.747.html",
+                    "size_bytes": 13940,
+                    "modified_time": "Mon Mar 10 17:29:54 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/coffee maker.f4c4aba8/diagnostic-2025-03-24-19-00-52.329.html",
+                    "size_bytes": 14919,
+                    "modified_time": "Mon Mar 24 19:00:52 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/coffee maker.f4c4aba8/diagnostic-2025-03-10-17-29-55.122.json",
+                    "size_bytes": 4494,
+                    "modified_time": "Mon Mar 10 17:29:55 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/coffee maker.f4c4aba8/report.html",
+                    "size_bytes": 10120,
+                    "modified_time": "Mon Mar 24 19:00:52 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/coffee maker.f4c4aba8/diagnostic-2025-03-10-17-29-55.148.json",
+                    "size_bytes": 2170,
+                    "modified_time": "Mon Mar 10 17:29:55 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/coffee maker.f4c4aba8/diagnostic-2025-03-10-17-29-50.254.json",
+                    "size_bytes": 7411,
+                    "modified_time": "Mon Mar 10 17:29:50 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/coffee maker.f4c4aba8/diagnostic-2025-03-10-17-29-49.534.json",
+                    "size_bytes": 5936,
+                    "modified_time": "Mon Mar 10 17:29:49 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/coffee maker.f4c4aba8/changed-files-pushing-events.json",
+                    "size_bytes": 266,
+                    "modified_time": "Mon Mar 10 17:29:54 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/coffee maker.f4c4aba8/diagnostic-2025-03-10-17-29-50.037.html",
+                    "size_bytes": 15127,
+                    "modified_time": "Mon Mar 10 17:29:50 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-12-24-21-34-32.756.json",
+                    "size_bytes": 4965,
+                    "modified_time": "Tue Dec 24 21:34:32 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-09-07-19-24-24.583.html",
+                    "size_bytes": 14932,
+                    "modified_time": "Sat Sep  7 19:24:24 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2025-12-02-10-58-53.588.html",
+                    "size_bytes": 16133,
+                    "modified_time": "Tue Dec  2 10:58:53 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-12-25-11-11-43.262.json",
+                    "size_bytes": 5828,
+                    "modified_time": "Wed Dec 25 11:11:43 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-12-24-21-34-35.248.json",
+                    "size_bytes": 28582,
+                    "modified_time": "Tue Dec 24 21:34:35 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-09-07-19-24-02.000.html",
+                    "size_bytes": 16123,
+                    "modified_time": "Sat Sep  7 19:24:02 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2025-01-02-08-35-10.871.html",
+                    "size_bytes": 16048,
+                    "modified_time": "Thu Jan  2 08:35:11 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2026-01-27-16-35-19.011.html",
+                    "size_bytes": 16044,
+                    "modified_time": "Tue Jan 27 16:35:19 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2025-03-09-22-20-10.565.json",
+                    "size_bytes": 5837,
+                    "modified_time": "Sun Mar  9 22:20:10 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-12-25-11-11-43.407.html",
+                    "size_bytes": 14930,
+                    "modified_time": "Wed Dec 25 11:11:43 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-12-24-21-34-47.823.html",
+                    "size_bytes": 14915,
+                    "modified_time": "Tue Dec 24 21:34:47 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-09-07-19-24-12.228.json",
+                    "size_bytes": 28577,
+                    "modified_time": "Sat Sep  7 19:24:12 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-12-24-21-34-35.883.html",
+                    "size_bytes": 15299,
+                    "modified_time": "Tue Dec 24 21:34:35 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-12-24-21-34-27.825.html",
+                    "size_bytes": 16142,
+                    "modified_time": "Tue Dec 24 21:34:28 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2025-03-04-10-23-36.680.json",
+                    "size_bytes": 5822,
+                    "modified_time": "Tue Mar  4 10:23:36 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-11-04-16-01-11.515.html",
+                    "size_bytes": 14910,
+                    "modified_time": "Mon Nov  4 16:01:11 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/shared-index-events.json",
+                    "size_bytes": 6419,
+                    "modified_time": "Tue Jan 27 16:35:19 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-11-04-16-01-11.201.html",
+                    "size_bytes": 16085,
+                    "modified_time": "Mon Nov  4 16:01:11 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-12-24-21-34-47.849.html",
+                    "size_bytes": 13864,
+                    "modified_time": "Tue Dec 24 21:34:47 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-11-04-16-01-11.580.html",
+                    "size_bytes": 14925,
+                    "modified_time": "Mon Nov  4 16:01:11 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-09-07-19-24-12.515.html",
+                    "size_bytes": 13915,
+                    "modified_time": "Sat Sep  7 19:24:12 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-09-07-19-24-24.615.html",
+                    "size_bytes": 13864,
+                    "modified_time": "Sat Sep  7 19:24:24 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-11-04-16-47-53.603.html",
+                    "size_bytes": 16046,
+                    "modified_time": "Mon Nov  4 16:47:53 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-09-07-19-24-12.392.json",
+                    "size_bytes": 4846,
+                    "modified_time": "Sat Sep  7 19:24:12 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-09-07-19-24-09.712.html",
+                    "size_bytes": 16177,
+                    "modified_time": "Sat Sep  7 19:24:09 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-12-24-21-34-35.702.html",
+                    "size_bytes": 13927,
+                    "modified_time": "Tue Dec 24 21:34:35 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-11-04-16-47-53.603.json",
+                    "size_bytes": 5839,
+                    "modified_time": "Mon Nov  4 16:47:53 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-09-07-19-24-09.712.json",
+                    "size_bytes": 5889,
+                    "modified_time": "Sat Sep  7 19:24:09 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-12-24-21-34-35.702.json",
+                    "size_bytes": 2589,
+                    "modified_time": "Tue Dec 24 21:34:35 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-09-07-19-24-12.392.html",
+                    "size_bytes": 15161,
+                    "modified_time": "Sat Sep  7 19:24:12 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-09-07-19-24-24.615.json",
+                    "size_bytes": 2175,
+                    "modified_time": "Sat Sep  7 19:24:24 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-09-07-19-24-12.515.json",
+                    "size_bytes": 2578,
+                    "modified_time": "Sat Sep  7 19:24:12 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-11-04-16-01-11.580.json",
+                    "size_bytes": 4449,
+                    "modified_time": "Mon Nov  4 16:01:11 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-12-24-21-34-47.849.json",
+                    "size_bytes": 2175,
+                    "modified_time": "Tue Dec 24 21:34:47 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-11-04-16-01-11.201.json",
+                    "size_bytes": 5873,
+                    "modified_time": "Mon Nov  4 16:01:11 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-11-04-16-01-11.515.json",
+                    "size_bytes": 4474,
+                    "modified_time": "Mon Nov  4 16:01:11 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2025-03-04-10-23-36.680.html",
+                    "size_bytes": 16121,
+                    "modified_time": "Tue Mar  4 10:23:36 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-12-24-21-34-27.825.json",
+                    "size_bytes": 5997,
+                    "modified_time": "Tue Dec 24 21:34:28 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-09-07-19-24-12.228.html",
+                    "size_bytes": 25442,
+                    "modified_time": "Sat Sep  7 19:24:12 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-12-24-21-34-47.823.json",
+                    "size_bytes": 4509,
+                    "modified_time": "Tue Dec 24 21:34:47 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-12-24-21-34-35.883.json",
+                    "size_bytes": 5039,
+                    "modified_time": "Tue Dec 24 21:34:35 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2025-03-09-22-20-10.565.html",
+                    "size_bytes": 16044,
+                    "modified_time": "Sun Mar  9 22:20:10 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-12-25-11-11-43.407.json",
+                    "size_bytes": 4456,
+                    "modified_time": "Wed Dec 25 11:11:43 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2026-01-27-16-35-19.011.json",
+                    "size_bytes": 5866,
+                    "modified_time": "Tue Jan 27 16:35:19 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2025-01-02-08-35-10.871.json",
+                    "size_bytes": 5840,
+                    "modified_time": "Thu Jan  2 08:35:11 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/report.html",
+                    "size_bytes": 21366,
+                    "modified_time": "Tue Jan 27 16:35:19 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-09-07-19-24-02.000.json",
+                    "size_bytes": 6001,
+                    "modified_time": "Sat Sep  7 19:24:02 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-12-24-21-34-35.248.html",
+                    "size_bytes": 25446,
+                    "modified_time": "Tue Dec 24 21:34:35 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2025-12-02-10-58-53.588.json",
+                    "size_bytes": 5824,
+                    "modified_time": "Tue Dec  2 10:58:53 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-12-25-11-11-43.262.html",
+                    "size_bytes": 16076,
+                    "modified_time": "Wed Dec 25 11:11:43 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-09-07-19-24-24.583.json",
+                    "size_bytes": 4507,
+                    "modified_time": "Sat Sep  7 19:24:24 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/changed-files-pushing-events.json",
+                    "size_bytes": 528,
+                    "modified_time": "Tue Dec 24 21:34:47 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day20.6877f902/diagnostic-2024-12-24-21-34-32.756.html",
+                    "size_bytes": 15197,
+                    "modified_time": "Tue Dec 24 21:34:32 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mail merge project start.9c027342/diagnostic-2025-01-25-18-38-26.059.html",
+                    "size_bytes": 16298,
+                    "modified_time": "Sat Jan 25 18:38:26 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mail merge project start.9c027342/diagnostic-2025-01-02-10-00-32.677.json",
+                    "size_bytes": 2691,
+                    "modified_time": "Thu Jan  2 10:00:32 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mail merge project start.9c027342/diagnostic-2025-01-25-18-38-25.266.html",
+                    "size_bytes": 14040,
+                    "modified_time": "Sat Jan 25 18:38:25 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mail merge project start.9c027342/diagnostic-2025-01-25-18-38-25.681.json",
+                    "size_bytes": 2914,
+                    "modified_time": "Sat Jan 25 18:38:25 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mail merge project start.9c027342/diagnostic-2025-01-02-10-00-32.292.json",
+                    "size_bytes": 5132,
+                    "modified_time": "Thu Jan  2 10:00:32 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mail merge project start.9c027342/diagnostic-2025-03-04-08-53-21.742.html",
+                    "size_bytes": 16137,
+                    "modified_time": "Tue Mar  4 08:53:22 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mail merge project start.9c027342/diagnostic-2025-01-25-18-37-58.141.json",
+                    "size_bytes": 5918,
+                    "modified_time": "Sat Jan 25 18:37:58 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mail merge project start.9c027342/diagnostic-2025-01-25-18-38-25.757.json",
+                    "size_bytes": 6394,
+                    "modified_time": "Sat Jan 25 18:38:25 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mail merge project start.9c027342/diagnostic-2025-02-05-18-50-31.329.html",
+                    "size_bytes": 16134,
+                    "modified_time": "Wed Feb  5 18:50:31 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mail merge project start.9c027342/shared-index-events.json",
+                    "size_bytes": 3210,
+                    "modified_time": "Tue Mar  4 08:53:21 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mail merge project start.9c027342/diagnostic-2025-02-05-18-50-31.190.html",
+                    "size_bytes": 14946,
+                    "modified_time": "Wed Feb  5 18:50:31 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mail merge project start.9c027342/diagnostic-2025-01-02-10-00-32.444.html",
+                    "size_bytes": 15594,
+                    "modified_time": "Thu Jan  2 10:00:32 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mail merge project start.9c027342/diagnostic-2025-02-05-18-50-31.447.html",
+                    "size_bytes": 14689,
+                    "modified_time": "Wed Feb  5 18:50:31 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mail merge project start.9c027342/diagnostic-2025-02-09-22-41-52.260.html",
+                    "size_bytes": 16165,
+                    "modified_time": "Sun Feb  9 22:41:53 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mail merge project start.9c027342/diagnostic-2025-02-09-22-41-52.260.json",
+                    "size_bytes": 5922,
+                    "modified_time": "Sun Feb  9 22:41:52 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mail merge project start.9c027342/diagnostic-2025-01-02-10-00-32.444.json",
+                    "size_bytes": 6256,
+                    "modified_time": "Thu Jan  2 10:00:32 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mail merge project start.9c027342/diagnostic-2025-02-05-18-50-31.447.json",
+                    "size_bytes": 3970,
+                    "modified_time": "Wed Feb  5 18:50:31 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mail merge project start.9c027342/diagnostic-2025-02-05-18-50-31.190.json",
+                    "size_bytes": 4480,
+                    "modified_time": "Wed Feb  5 18:50:31 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mail merge project start.9c027342/diagnostic-2025-01-25-18-38-25.757.html",
+                    "size_bytes": 15917,
+                    "modified_time": "Sat Jan 25 18:38:25 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mail merge project start.9c027342/diagnostic-2025-02-05-18-50-31.329.json",
+                    "size_bytes": 5947,
+                    "modified_time": "Wed Feb  5 18:50:31 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mail merge project start.9c027342/diagnostic-2025-03-04-08-53-21.742.json",
+                    "size_bytes": 5895,
+                    "modified_time": "Tue Mar  4 08:53:21 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mail merge project start.9c027342/diagnostic-2025-01-25-18-37-58.141.html",
+                    "size_bytes": 16144,
+                    "modified_time": "Sat Jan 25 18:37:58 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mail merge project start.9c027342/diagnostic-2025-01-25-18-38-25.681.html",
+                    "size_bytes": 14203,
+                    "modified_time": "Sat Jan 25 18:38:25 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mail merge project start.9c027342/diagnostic-2025-01-02-10-00-32.292.html",
+                    "size_bytes": 15670,
+                    "modified_time": "Thu Jan  2 10:00:32 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mail merge project start.9c027342/diagnostic-2025-01-25-18-38-25.266.json",
+                    "size_bytes": 2696,
+                    "modified_time": "Sat Jan 25 18:38:25 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mail merge project start.9c027342/report.html",
+                    "size_bytes": 13542,
+                    "modified_time": "Tue Mar  4 08:53:22 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mail merge project start.9c027342/diagnostic-2025-01-02-10-00-32.677.html",
+                    "size_bytes": 14042,
+                    "modified_time": "Thu Jan  2 10:00:32 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mail merge project start.9c027342/changed-files-pushing-events.json",
+                    "size_bytes": 527,
+                    "modified_time": "Sat Jan 25 18:38:48 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/mail merge project start.9c027342/diagnostic-2025-01-25-18-38-26.059.json",
+                    "size_bytes": 7179,
+                    "modified_time": "Sat Jan 25 18:38:26 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 25.dd21f7ff/diagnostic-2025-12-02-10-57-00.855.html",
+                    "size_bytes": 16303,
+                    "modified_time": "Tue Dec  2 10:57:00 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 25.dd21f7ff/diagnostic-2025-07-18-10-30-53.902.json",
+                    "size_bytes": 7060,
+                    "modified_time": "Fri Jul 18 10:30:53 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 25.dd21f7ff/diagnostic-2025-07-18-10-39-29.006.json",
+                    "size_bytes": 12651,
+                    "modified_time": "Fri Jul 18 10:39:29 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 25.dd21f7ff/diagnostic-2025-07-18-10-30-52.960.html",
+                    "size_bytes": 16104,
+                    "modified_time": "Fri Jul 18 10:30:52 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 25.dd21f7ff/diagnostic-2025-07-18-10-39-31.439.json",
+                    "size_bytes": 4472,
+                    "modified_time": "Fri Jul 18 10:39:31 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 25.dd21f7ff/diagnostic-2025-12-02-10-56-54.562.html",
+                    "size_bytes": 16136,
+                    "modified_time": "Tue Dec  2 10:56:54 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 25.dd21f7ff/diagnostic-2025-07-18-10-39-29.036.json",
+                    "size_bytes": 2167,
+                    "modified_time": "Fri Jul 18 10:39:29 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 25.dd21f7ff/diagnostic-2025-12-02-10-57-00.630.json",
+                    "size_bytes": 4569,
+                    "modified_time": "Tue Dec  2 10:57:00 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 25.dd21f7ff/diagnostic-2025-07-18-10-30-53.618.html",
+                    "size_bytes": 15537,
+                    "modified_time": "Fri Jul 18 10:30:53 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 25.dd21f7ff/shared-index-events.json",
+                    "size_bytes": 963,
+                    "modified_time": "Tue Dec  2 10:56:54 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 25.dd21f7ff/diagnostic-2025-07-18-10-30-53.342.json",
+                    "size_bytes": 2785,
+                    "modified_time": "Fri Jul 18 10:30:53 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 25.dd21f7ff/diagnostic-2025-07-18-10-30-53.342.html",
+                    "size_bytes": 14057,
+                    "modified_time": "Fri Jul 18 10:30:53 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 25.dd21f7ff/diagnostic-2025-12-02-10-57-00.630.html",
+                    "size_bytes": 14928,
+                    "modified_time": "Tue Dec  2 10:57:00 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 25.dd21f7ff/diagnostic-2025-07-18-10-30-53.618.json",
+                    "size_bytes": 6325,
+                    "modified_time": "Fri Jul 18 10:30:53 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 25.dd21f7ff/diagnostic-2025-07-18-10-39-29.036.html",
+                    "size_bytes": 13844,
+                    "modified_time": "Fri Jul 18 10:39:29 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 25.dd21f7ff/diagnostic-2025-12-02-10-56-54.562.json",
+                    "size_bytes": 5944,
+                    "modified_time": "Tue Dec  2 10:56:54 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 25.dd21f7ff/diagnostic-2025-07-18-10-39-31.439.html",
+                    "size_bytes": 14863,
+                    "modified_time": "Fri Jul 18 10:39:31 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 25.dd21f7ff/report.html",
+                    "size_bytes": 12607,
+                    "modified_time": "Tue Dec  2 10:57:00 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 25.dd21f7ff/diagnostic-2025-07-18-10-30-52.960.json",
+                    "size_bytes": 5882,
+                    "modified_time": "Fri Jul 18 10:30:52 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 25.dd21f7ff/diagnostic-2025-07-18-10-30-53.902.html",
+                    "size_bytes": 16082,
+                    "modified_time": "Fri Jul 18 10:30:53 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 25.dd21f7ff/diagnostic-2025-07-18-10-39-29.006.html",
+                    "size_bytes": 17622,
+                    "modified_time": "Fri Jul 18 10:39:29 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 25.dd21f7ff/changed-files-pushing-events.json",
+                    "size_bytes": 1059,
+                    "modified_time": "Thu Jul 31 09:17:08 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/day 25.dd21f7ff/diagnostic-2025-12-02-10-57-00.855.json",
+                    "size_bytes": 8392,
+                    "modified_time": "Tue Dec  2 10:57:00 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/hirst painting.bc09884a/diagnostic-2025-12-02-11-42-23.822.html",
+                    "size_bytes": 16150,
+                    "modified_time": "Tue Dec  2 11:42:23 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/hirst painting.bc09884a/diagnostic-2025-12-02-11-42-24.960.html",
+                    "size_bytes": 16958,
+                    "modified_time": "Tue Dec  2 11:42:24 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/hirst painting.bc09884a/diagnostic-2025-12-02-11-42-30.745.html",
+                    "size_bytes": 14930,
+                    "modified_time": "Tue Dec  2 11:42:30 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/hirst painting.bc09884a/diagnostic-2025-12-02-11-42-24.772.json",
+                    "size_bytes": 4912,
+                    "modified_time": "Tue Dec  2 11:42:24 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/hirst painting.bc09884a/shared-index-events.json",
+                    "size_bytes": 642,
+                    "modified_time": "Tue Dec  2 11:42:23 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/hirst painting.bc09884a/diagnostic-2025-12-02-11-42-29.191.json",
+                    "size_bytes": 2610,
+                    "modified_time": "Tue Dec  2 11:42:29 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/hirst painting.bc09884a/diagnostic-2025-12-02-11-42-29.191.html",
+                    "size_bytes": 13948,
+                    "modified_time": "Tue Dec  2 11:42:29 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/hirst painting.bc09884a/diagnostic-2025-12-02-11-42-24.772.html",
+                    "size_bytes": 15162,
+                    "modified_time": "Tue Dec  2 11:42:24 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/hirst painting.bc09884a/report.html",
+                    "size_bytes": 7998,
+                    "modified_time": "Tue Dec  2 11:42:30 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/hirst painting.bc09884a/diagnostic-2025-12-02-11-42-30.745.json",
+                    "size_bytes": 4496,
+                    "modified_time": "Tue Dec  2 11:42:30 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/hirst painting.bc09884a/diagnostic-2025-12-02-11-42-24.960.json",
+                    "size_bytes": 9000,
+                    "modified_time": "Tue Dec  2 11:42:24 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/hirst painting.bc09884a/changed-files-pushing-events.json",
+                    "size_bytes": 264,
+                    "modified_time": "Tue Dec  2 11:42:30 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/JetBrains/PyCharmCE2024.1/indexing-diagnostic/hirst painting.bc09884a/diagnostic-2025-12-02-11-42-23.822.json",
+                    "size_bytes": 5955,
+                    "modified_time": "Tue Dec  2 11:42:23 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DrLogs/rpc_server_32765.log",
+                    "size_bytes": 34059,
+                    "modified_time": "Sun Aug 25 10:50:18 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DrLogs/2024-08-25.log",
+                    "size_bytes": 22972,
+                    "modified_time": "Sun Aug 25 10:50:32 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DrLogs/wsid_2024-08-25.log",
+                    "size_bytes": 86,
+                    "modified_time": "Sun Aug 25 10:47:55 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DrLogs/rpc_client_32681.log",
+                    "size_bytes": 23759,
+                    "modified_time": "Sun Aug 25 10:50:28 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DrLogs/dre.log",
+                    "size_bytes": 16240,
+                    "modified_time": "Sun Aug 25 10:50:04 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DrLogs/wsuprade_2024-08-25.log",
+                    "size_bytes": 374,
+                    "modified_time": "Sun Aug 25 10:48:06 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/DrLogs/WGPMessage.db",
+                    "size_bytes": 12288,
+                    "modified_time": "Sun Aug 25 10:47:56 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/ZoomPhone/ProcessInfo.plist",
+                    "size_bytes": 0,
+                    "modified_time": "Thu Nov 14 22:52:40 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/VMware Fusion/vmware-fusionStartMenu-2.log",
+                    "size_bytes": 980,
+                    "modified_time": "Mon Jan 12 21:07:04 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/VMware Fusion/fusion.log",
+                    "size_bytes": 4144,
+                    "modified_time": "Mon Feb  2 11:00:18 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/VMware Fusion/vmware-fusionStartMenu-1.log",
+                    "size_bytes": 980,
+                    "modified_time": "Tue Jan 20 11:46:38 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/VMware Fusion/vmware-fusionStartMenu-0.log",
+                    "size_bytes": 980,
+                    "modified_time": "Wed Jan 21 15:36:27 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/VMware Fusion/fusionUploadedData.log",
+                    "size_bytes": 6409,
+                    "modified_time": "Thu Jan 29 11:00:54 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/VMware Fusion/vmware-vmfusion-2.log",
+                    "size_bytes": 105183,
+                    "modified_time": "Wed Jan 14 08:54:39 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/VMware Fusion/vmware-vmfusion-0.log",
+                    "size_bytes": 104100,
+                    "modified_time": "Tue Jan 27 16:44:52 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/VMware Fusion/vmware-vmfusion-1.log",
+                    "size_bytes": 117263,
+                    "modified_time": "Tue Jan 20 14:20:20 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/VMware Fusion/vmware-vmfusion.log",
+                    "size_bytes": 147572,
+                    "modified_time": "Mon Feb  2 11:00:19 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/VMware Fusion/vmware-fusionStartMenu.log",
+                    "size_bytes": 980,
+                    "modified_time": "Thu Jan 29 11:00:54 2026"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/AppAnalytics/com.apple.iWork.Keynote.640E3EEB-AF4F-4B9E-9E1F-1D7632D90255.json",
+                    "size_bytes": 1873,
+                    "modified_time": "Mon Dec  1 18:22:46 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/AppAnalytics/com.apple.iWork.Pages.1BA11C44-F184-48A5-9583-22B7F423E7AD.json",
+                    "size_bytes": 1935,
+                    "modified_time": "Mon Dec  1 18:55:21 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/AppAnalytics/com.apple.iWork.Keynote.E578675D-453E-4C9C-AB25-3E7076DD8540.json",
+                    "size_bytes": 1873,
+                    "modified_time": "Mon Dec  1 18:34:03 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/AppAnalytics/com.apple.iWork.Keynote.02A95B95-2357-4E1C-B34D-BA90151D27D8.json",
+                    "size_bytes": 1873,
+                    "modified_time": "Mon Dec  1 18:23:08 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/AppAnalytics/com.apple.iWork.Keynote.CA8CB51B-E0A5-46D3-9D2C-E589DA3A34BC.json",
+                    "size_bytes": 1873,
+                    "modified_time": "Mon Dec  1 18:38:47 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/AppAnalytics/com.apple.iWork.Keynote.A101D68A-6802-446B-89B5-777D2B97BEFB.json",
+                    "size_bytes": 3002,
+                    "modified_time": "Mon Dec  1 18:54:46 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/AppAnalytics/com.apple.iWork.Pages.14012E21-254B-45C8-8C78-DC53487211CF.json",
+                    "size_bytes": 2583,
+                    "modified_time": "Mon Dec  1 08:04:21 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/AppAnalytics/com.apple.iWork.Keynote.DACBC691-6481-4EB7-80B3-9405B6356768.json",
+                    "size_bytes": 1873,
+                    "modified_time": "Mon Dec  1 18:23:14 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/AppAnalytics/com.apple.iWork.Keynote.F0975818-0B18-489D-A492-EAB9E1ACC845.json",
+                    "size_bytes": 1873,
+                    "modified_time": "Mon Dec  1 18:54:30 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/AppAnalytics/com.apple.iWork.Keynote.A8D3785B-EE49-4E70-9DA6-F801F4B3C3BD.json",
+                    "size_bytes": 1867,
+                    "modified_time": "Mon Dec  1 18:25:12 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/AppAnalytics/com.apple.iWork.Pages.F3F10ACD-5394-4050-A6FC-AB61B36AE652.json",
+                    "size_bytes": 1937,
+                    "modified_time": "Mon Dec  1 18:22:14 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/AppAnalytics/com.apple.iWork.Keynote.A3FFD7FB-3AE2-4925-BD3B-F1924CFC4D17.json",
+                    "size_bytes": 1873,
+                    "modified_time": "Mon Dec  1 18:43:23 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/AppAnalytics/com.apple.iWork.Keynote.F8EE5F59-E7E7-4B79-A839-64D2AA8651BC.json",
+                    "size_bytes": 1867,
+                    "modified_time": "Mon Dec  1 18:24:30 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/AppAnalytics/com.apple.iWork.Keynote.E3F20714-31CA-4A51-B21F-EFF3D22BE5B7.json",
+                    "size_bytes": 2434,
+                    "modified_time": "Mon Dec  1 18:54:32 2025"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/com.trendmicro.TrendCleanerPro/com.trendmicro.TrendCleanerPro 2024-08-28--13-15-01-470.log",
+                    "size_bytes": 9691,
+                    "modified_time": "Wed Aug 28 18:52:30 2024"
+                },
+                {
+                    "path": "/Users/princech/Library/Logs/Sync/syncservices.log",
+                    "size_bytes": 3564,
+                    "modified_time": "Sun Jan 12 18:15:51 2025"
+                }
+            ]
+        }
+    }
+}
